@@ -25,6 +25,11 @@ python test_sample_wav.py
 3. Applies `np.clip(audio * gain, -1.0, 1.0)` (use `(-1.0, 1.0)` for standard `float32` WAV headroom).
 4. Saves the result to `tested_sample_test.wav` and logs the new peak and RMS.
 
+## How to Use
+1. Name the audio file as `sample_test.wav`.
+2. in the file `inspect_audio.py`, go to line 46 and change the value of target_peak to desired amplification peak or attenuation peak.
+
+
 ## Notes
 
 * This is a static, clip-wide gain controller—not a noise canceller.
