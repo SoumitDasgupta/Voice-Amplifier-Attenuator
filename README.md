@@ -27,7 +27,7 @@ python test_sample_wav.py
 
 ## How to Use
 1. Name the audio file as `sample_test.wav`.
-2. in the file `inspect_audio.py`, go to line 46 and change the value of target_peak to desired amplification peak or attenuation peak.
+2. In the file `inspect_audio.py`, go to line 46 and change the value of target_peak to desired amplification peak or attenuation peak.
 
 
 ## Notes
